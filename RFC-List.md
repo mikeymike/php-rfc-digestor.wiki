@@ -7,7 +7,7 @@ Usage:
  rfc:list [--voting] [--discussion] [--draft] [--accepted] [--declined] [--withdrawn] [--inactive] [--all]
 ```
 
-## Example Output
+### Example Output
 
 ```
 $ in/php-rfc-digestor rfc:list
