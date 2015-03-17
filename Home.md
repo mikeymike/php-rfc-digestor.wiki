@@ -1,7 +1,3 @@
-# PHP RFC Digestor
-
-Easily track and view PHP RFCs. Get notified on the go when changes occur on specific a specific RFC or on all currently voting.
-
 ## Installation
 
 ```
